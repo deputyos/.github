@@ -1,10 +1,42 @@
-## deputyOS
+<p align="center">
+  <img src="deputyos-mark.svg" width="96" height="96" alt="deputyOS">
+</p>
 
-**Cutting-edge AI, running on your own devices.**
+<h2 align="center">Cutting-edge AI, running on your own devices.</h2>
 
-deputyOS sets up the best open AI models your computer can run, in one click, and puts capable agents to work beside them, on your files, even offline. It runs on Windows, macOS and Linux. Reach your agents from your phone, the web or the `deputyos` command line, and add an online AI or the cloud only when you want to.
+<p align="center">
+  deputyOS sets up the best open AI models your computer can run, in one click,<br>
+  and puts capable agents to work beside them, on your files, even offline.
+</p>
 
-- Download: [deputyos.com/download](https://www.deputyos.com/download/)
-- Install from a terminal: `curl -fsSL https://www.deputyos.com/install.sh | sh` (macOS, Linux) or `irm https://www.deputyos.com/install.ps1 | iex` (Windows)
-- Help: [docs.deputyos.com](https://docs.deputyos.com/)
-- Contact: [deputyos.com/contact](https://www.deputyos.com/contact/)
+<p align="center">
+  <a href="https://www.deputyos.com/download/"><b>Download</b></a> ·
+  <a href="https://docs.deputyos.com/"><b>Help</b></a> ·
+  <a href="https://web.deputyos.com/"><b>Your account</b></a> ·
+  <a href="https://www.deputyos.com/contact/"><b>Contact</b></a>
+</p>
+
+---
+
+### What you get
+
+- **AI on your hardware.** One click picks the strongest open model that fits your computer: Inkling 2 Mini on machines with 32 GB of memory or more, LFM2.5 on smaller ones. The engine is built in, and the choice is kept current.
+- **Agents that do the work.** Ready-made open-source agents run sealed off from the rest of your computer and only reach the folders and apps you allow.
+- **Windows, macOS and Linux.** The same app, local AI and command line everywhere, including Windows on Arm.
+- **Everywhere you are.** Reach your agents from your phone, the web or the `deputyos` command line. Add an online AI for the hardest jobs, or a cloud machine when an agent needs to stay on, only when you want to.
+
+### Install from a terminal
+
+```sh
+# macOS and Linux
+curl -fsSL https://www.deputyos.com/install.sh | sh
+```
+
+```powershell
+# Windows (PowerShell)
+irm https://www.deputyos.com/install.ps1 | iex
+```
+
+Add `--cli` (or `-Cli` on Windows) for servers without a screen, and `--with-ai` (`-WithAI`) to set up local AI straight away.
+
+<sub>deputyOS is proprietary software. The agent platforms and AI models it sets up keep their own licences.</sub>
