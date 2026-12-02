@@ -37,6 +37,6 @@ curl -fsSL https://www.deputyos.com/install.sh | sh
 irm https://www.deputyos.com/install.ps1 | iex
 ```
 
-Add `--cli` (or `-Cli` on Windows) for servers without a screen, and `--with-ai` (`-WithAI`) to set up local AI straight away.
+For a server without a screen, or to set up local AI straight away, pass options: `curl -fsSL https://www.deputyos.com/install.sh | sh -s -- --cli --with-ai`, or on Windows `& ([scriptblock]::Create((irm https://www.deputyos.com/install.ps1))) -Cli -WithAI`.
 
 <sub>deputyOS is proprietary software. The agent platforms and AI models it sets up keep their own licences.</sub>
