@@ -1,15 +1,11 @@
-<p align="center">
-  <img src="deputyos-mark.svg" width="96" height="96" alt="deputyOS">
-</p>
-
-<h1 align="center">deputyOS</h1>
-
-<h3 align="center">Cutting-edge AI, running on your own devices.</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="deputyos-banner-dark.png">
+  <img src="deputyos-banner-light.png" alt="deputyOS: cutting-edge AI, running on your own devices. The deputyOS app showing your agents on this computer." width="100%">
+</picture>
 
 <p align="center">
-  deputyOS sets up the best open AI models your computer can run, in one click,<br>
-  and puts capable agents to work beside them, on your files, even offline.<br>
-  Windows, macOS and Linux. Reach it from your phone, the web or the command line.
+  deputyOS sets up the best open AI models your computer can run, in one click, and puts capable agents to work beside them,<br>
+  on your files, even offline. Windows, macOS and Linux. Reach it from your phone, the web or the command line.
 </p>
 
 <p align="center">
