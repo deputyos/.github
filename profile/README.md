@@ -2,30 +2,67 @@
   <img src="deputyos-mark.svg" width="96" height="96" alt="deputyOS">
 </p>
 
-<h2 align="center">Cutting-edge AI, running on your own devices.</h2>
+<h1 align="center">deputyOS</h1>
+
+<h3 align="center">Cutting-edge AI, running on your own devices.</h3>
 
 <p align="center">
   deputyOS sets up the best open AI models your computer can run, in one click,<br>
-  and puts capable agents to work beside them, on your files, even offline.
+  and puts capable agents to work beside them, on your files, even offline.<br>
+  Windows, macOS and Linux. Reach it from your phone, the web or the command line.
 </p>
 
 <p align="center">
   <a href="https://www.deputyos.com/download/"><b>Download</b></a> ·
-  <a href="https://docs.deputyos.com/"><b>Help</b></a> ·
+  <a href="https://docs.deputyos.com/"><b>Documentation</b></a> ·
   <a href="https://web.deputyos.com/"><b>Your account</b></a> ·
+  <a href="https://www.deputyos.com/pricing/"><b>Pricing</b></a> ·
   <a href="https://www.deputyos.com/contact/"><b>Contact</b></a>
 </p>
 
 ---
 
-### What you get
+## Why deputyOS
 
-- **AI on your hardware.** One click picks the strongest open model that fits your computer: Inkling 2 Mini on machines with 32 GB of memory or more, LFM2.5 on smaller ones. The engine is built in, and the choice is kept current.
-- **Agents that do the work.** Ready-made open-source agents run sealed off from the rest of your computer and only reach the folders and apps you allow.
-- **Windows, macOS and Linux.** The same app, local AI and command line everywhere, including Windows on Arm.
-- **Everywhere you are.** Reach your agents from your phone, the web or the `deputyos` command line. Add an online AI for the hardest jobs, or a cloud machine when an agent needs to stay on, only when you want to.
+| | |
+|---|---|
+| 🧠 **Intelligence on your hardware** | One click picks the strongest open AI model that fits your computer, downloads it, checks it and starts it. The engine is built in, and the default models are kept current through a signed model list. |
+| 🤝 **Agents that do the work** | Ready-made open-source agents answer messages, research, write, keep routines and write code, working on your files where they are. |
+| 🔒 **Private by design** | Each agent runs sealed in its own virtual machine. It only reaches the folders, apps and commands you allow, and asks before it acts where you want it to. With local AI, nothing leaves your computer. |
+| 💻 **Every desktop** | The same app, local AI and command line on Windows (including Windows on Arm), macOS (Apple silicon) and Linux. |
+| 📱 **Everywhere you are** | Reach your agents from the phone app, from any browser at web.deputyos.com, or from the `deputyos` command line. |
+| ☁️ **Online AI and the cloud when you want them** | Add an online AI per agent for the hardest jobs, or run an agent on a cloud machine when it needs to stay on. Both are optional. |
 
-### Install from a terminal
+## Local AI, picked for your computer
+
+deputyOS chooses by how much memory your computer has (on a Mac, the memory it shares with the graphics; on a PC with a graphics card, its video memory too):
+
+| Memory | Model deputyOS sets up |
+|---|---|
+| 32 GB or more | **Inkling 2 Mini** (Thinking Machines) |
+| 16 to 31 GB | **LFM2.5 8B** (Liquid AI) |
+| 8 to 15 GB | **LFM2.5 2.6B** |
+| Under 8 GB | **LFM2.5 1.2B** |
+
+It runs on [mullama](https://github.com/local-llm-net/mullama), with Apple's Metal on Macs and Vulkan or CUDA on PCs, falling back to the processor when a graphics card can't help. Already use Ollama, LM Studio, Jan, llama.cpp or vLLM? deputyOS finds it and offers it to your agents instead. Each model's own licence is shown before it downloads.
+
+## The agents
+
+| Agent | What it's good at |
+|---|---|
+| **OpenClaw** | A personal assistant in the chat apps you already use, for messages, research, reminders, email and the web. |
+| **Hermes Agent** | A self-improving assistant that remembers preferences, turns routines into skills and runs scheduled tasks. |
+| **Khoj** | A second brain: ask questions of your notes and documents, and summarise and compare reports and contracts. |
+| **nanobot** | A small, fast assistant with its own workbench that chats in Telegram, Discord, Slack, WhatsApp and email. |
+| **ZeroClaw** | A tiny assistant that asks before it acts and runs in about 1 GB of memory. |
+| **OpenHands** | An AI software engineer that writes, runs and fixes code, and can open pull requests. |
+| **Agent Zero** | A general-purpose agent with a whole Linux computer of its own, for research, documents and data work. |
+
+Each one is open source under its own licence; deputyOS installs it, keeps it updated and keeps it contained. See the [agent guides](https://docs.deputyos.com/guide/platforms/).
+
+## Install
+
+**Download the app** for Windows, macOS or Linux from [deputyos.com/download](https://www.deputyos.com/download/), or install from a terminal:
 
 ```sh
 # macOS and Linux
@@ -37,6 +74,48 @@ curl -fsSL https://www.deputyos.com/install.sh | sh
 irm https://www.deputyos.com/install.ps1 | iex
 ```
 
-For a server without a screen, or to set up local AI straight away, pass options: `curl -fsSL https://www.deputyos.com/install.sh | sh -s -- --cli --with-ai`, or on Windows `& ([scriptblock]::Create((irm https://www.deputyos.com/install.ps1))) -Cli -WithAI`.
+Options for servers and set-up in one go:
 
-<sub>deputyOS is proprietary software. The agent platforms and AI models it sets up keep their own licences.</sub>
+```sh
+curl -fsSL https://www.deputyos.com/install.sh | sh -s -- --cli --with-ai
+```
+
+```powershell
+& ([scriptblock]::Create((irm https://www.deputyos.com/install.ps1))) -Cli -WithAI
+```
+
+Every download is checked against published checksums. Homebrew, apt and winget packages are coming. See [Install from the command line](https://docs.deputyos.com/get-started/install-command-line/).
+
+## The command line
+
+Everything the app does, from a terminal: tables for people, `--json` for scripts.
+
+```sh
+deputyos local-ai setup                 # the best model for this computer
+deputyos agent create helper --profile hermes
+deputyos chat helper                    # talk to it, with streamed replies
+deputyos routine list helper
+deputyos access approvals               # what your agents are waiting for you to allow
+deputyos backup now helper
+deputyos doctor                         # check this computer
+```
+
+Full reference: [docs.deputyos.com/reference/cli](https://docs.deputyos.com/reference/cli/).
+
+## Pricing
+
+deputyOS is **free on your own computers**: unlimited agents, built-in local AI, the command line and local backups, with no account needed. You pay only for what deputyOS runs for you: managed remote access and backups per agent, and cloud machines by the hour. See [pricing](https://www.deputyos.com/pricing/).
+
+## Learn more
+
+- [What deputyOS is](https://docs.deputyos.com/) and [getting started](https://docs.deputyos.com/guide/getting-started/)
+- [Local AI](https://docs.deputyos.com/guide/local-ai/) and [choosing an AI](https://docs.deputyos.com/get-started/choose-ai/)
+- [Platform support](https://docs.deputyos.com/get-started/platform-support/)
+- [Security overview](https://docs.deputyos.com/security/overview/), [computer access](https://docs.deputyos.com/security/computer-access/) and [what deputyOS sends](https://docs.deputyos.com/security/what-deputyos-sends/)
+- [The phone app](https://docs.deputyos.com/phone/app/) and [cloud agents](https://docs.deputyos.com/cloud/agents/)
+
+## Security
+
+Found a vulnerability? Please report it privately: see [reporting vulnerabilities](https://docs.deputyos.com/security/reporting-vulnerabilities/).
+
+<sub>deputyOS is proprietary software: <a href="https://docs.deputyos.com/legal/terms/">terms</a> · <a href="https://docs.deputyos.com/legal/privacy/">privacy</a>. The agent platforms, the local AI engine and the AI models it sets up keep their own licences.</sub>
