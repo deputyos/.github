@@ -110,6 +110,17 @@ deputyOS is **free on your own computers**: unlimited agents, built-in local AI,
 - [Security overview](https://docs.deputyos.com/security/overview/), [computer access](https://docs.deputyos.com/security/computer-access/) and [what deputyOS sends](https://docs.deputyos.com/security/what-deputyos-sends/)
 - [The phone app](https://docs.deputyos.com/phone/app/) and [cloud agents](https://docs.deputyos.com/cloud/agents/)
 
+## Open-source projects
+
+We also look after a few open-source projects, each under the MIT licence:
+
+| Project | What it is |
+|---|---|
+| [**openclawOS**](https://github.com/deputyos/openclawOS) · [site](https://openclawos.neullabs.com) | An OS-like architecture for AI assistants, with a kernel and process-isolated applications. |
+| [**openclawMU**](https://github.com/deputyos/openclawMU) · [site](https://openclawmu.neullabs.com) | A multi-tenant fork of OpenClaw with strict data isolation. |
+| [**openclaw-rs**](https://github.com/deputyos/openclaw-rs) · [site](https://openclaw-rs.neullabs.com) | A community Rust implementation of OpenClaw. |
+| [**ukkin**](https://github.com/deputyos/ukkin) · [site](https://ukkin.neullabs.com) | Create AI agents on your phone that automate your daily tasks. |
+
 ## Security
 
 Found a vulnerability? Please report it privately: see [reporting vulnerabilities](https://docs.deputyos.com/security/reporting-vulnerabilities/).
