@@ -119,7 +119,6 @@ We also look after a few open-source projects, each under the MIT licence:
 | [**openclawOS**](https://github.com/deputyos/openclawOS) · [site](https://openclawos.neullabs.com) | An OS-like architecture for AI assistants, with a kernel and process-isolated applications. |
 | [**openclawMU**](https://github.com/deputyos/openclawMU) · [site](https://openclawmu.neullabs.com) | A multi-tenant fork of OpenClaw with strict data isolation. |
 | [**openclaw-rs**](https://github.com/deputyos/openclaw-rs) · [site](https://openclaw-rs.neullabs.com) | A community Rust implementation of OpenClaw. |
-| [**ukkin**](https://github.com/deputyos/ukkin) · [site](https://ukkin.neullabs.com) | Create AI agents on your phone that automate your daily tasks. |
 
 ## Security
 
