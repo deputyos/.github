@@ -117,7 +117,7 @@ We also look after a few open-source projects, each under the MIT licence:
 | Project | What it is |
 |---|---|
 | [**openclawOS**](https://github.com/deputyos/openclawOS) · [site](https://openclawos.neullabs.com) | An OS-like architecture for AI assistants, with a kernel and process-isolated applications. |
-| [**openclawMU**](https://github.com/deputyos/openclawMU) · [site](https://openclawmu.neullabs.com) | A multi-tenant fork of OpenClaw with strict data isolation. |
+| [**openclawMU**](https://github.com/deputyos/openclawMU) · [site](https://openclawmu.neullabs.com) | A multi-tenant fork of OpenClaw. Tenant isolation is still being hardened, so run only tenants you trust. |
 | [**openclaw-rs**](https://github.com/deputyos/openclaw-rs) · [site](https://openclaw-rs.neullabs.com) | A community Rust implementation of OpenClaw. |
 
 ## Security
