@@ -1,0 +1,10 @@
+{
+  "org": "deputyos",
+  "owners": ["dipankar"],
+  "exclude": ["claude"],
+  "exclude_repos": [],
+  "since": {},
+  "board_url": "https://github.com/search?q=org%3Adeputyos+label%3A%22good+first+issue%22+is%3Aissue+is%3Aopen&type=issues",
+  "discussions_url": "https://github.com/orgs/deputyos/discussions",
+  "max": 100
+}
