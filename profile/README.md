@@ -120,6 +120,26 @@ We also look after a few open-source projects, each under the MIT licence:
 | [**openclawMU**](https://github.com/deputyos/openclawMU) · [site](https://openclawmu.neullabs.com) | A multi-tenant fork of OpenClaw. Tenant isolation is still being hardened, so run only tenants you trust. |
 | [**openclaw-rs**](https://github.com/deputyos/openclaw-rs) · [site](https://openclaw-rs.neullabs.com) | A community Rust implementation of OpenClaw. |
 
+## Contribute
+
+The open-source projects above, and [deputyos-ce](https://github.com/deputyos/deputyos-ce) (the open-source core that runs an agent in its own virtual machine), take contributions. Comment on an issue to claim it.
+
+**Pick a track:**
+
+- **Rust** (openclaw-rs, deputyos-ce): [good first issues](https://github.com/search?q=repo:deputyos/openclaw-rs+repo:deputyos/deputyos-ce+is:issue+is:open+label:%22good+first+issue%22&type=issues)
+- **TypeScript** (openclawMU, openclawOS): [good first issues](https://github.com/search?q=repo:deputyos/openclawMU+repo:deputyos/openclawOS+is:issue+is:open+label:%22good+first+issue%22&type=issues)
+- **Working with a coding agent**: [agent-ready issues](https://github.com/search?q=org:deputyos+is:issue+is:open+label:agent-ready&type=issues) name the files involved and say when the work is done.
+- **No code: docs and awesome lists**: [documentation issues](https://github.com/search?q=org:deputyos+is:issue+is:open+label:documentation&type=issues) · [list entries](https://github.com/search?q=repo:deputyos/awesome-self-hosted-agents+repo:deputyos/awesome-openclaw-runtimes+is:issue+is:open+label:%22good+first+issue%22&type=issues)
+- **Integrations** (MCP, Agent Client Protocol, ClawHub, OpenTelemetry, local AI engines): [integration issues](https://github.com/search?q=org:deputyos+is:issue+is:open+label:integration&type=issues)
+
+**Finished one? Try a second project:**
+
+- **openclaw-rs + openclawMU or openclawOS:** all three are built around OpenClaw (a Rust implementation, a multi-tenant fork, an OS-like architecture), so what you learn about its agents, sessions and tools in one helps you read the others.
+- **deputyos-ce + openclawMU:** deputyos-ce runs OpenClaw as one of its agents inside a virtual machine; openclawMU is a fork of OpenClaw you can read and change.
+- **any project + [awesome-openclaw-runtimes](https://github.com/deputyos/awesome-openclaw-runtimes):** after working on one OpenClaw runtime, you can judge entries for the list.
+
+Merged a pull request? Add yourself to **[deputyOS talent](https://github.com/deputyos/talent)**, where your page links your merged work ([how to join](https://github.com/deputyos/talent/blob/main/JOINING.md)). More in the [contributing guide](https://github.com/deputyos/.github/blob/main/CONTRIBUTING.md) and [standing out as a contributor](https://github.com/deputyos/.github/blob/main/STANDING-OUT.md).
+
 ## Security
 
 Found a vulnerability? Please report it privately: see [reporting vulnerabilities](https://docs.deputyos.com/security/reporting-vulnerabilities/).
