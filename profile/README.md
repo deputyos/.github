@@ -145,3 +145,17 @@ Merged a pull request? Add yourself to **[deputyOS talent](https://github.com/de
 Found a vulnerability? Please report it privately: see [reporting vulnerabilities](https://docs.deputyos.com/security/reporting-vulnerabilities/).
 
 <sub>deputyOS is proprietary software: <a href="https://docs.deputyos.com/legal/terms/">terms</a> · <a href="https://docs.deputyos.com/legal/privacy/">privacy</a>. The agent platforms, the local AI engine and the AI models it sets up keep their own licences.</sub>
+
+## Contributors
+
+<!-- contributors:start -->
+
+<p align="left">
+<a href="https://github.com/iannini25"><img src="https://github.com/iannini25.png?size=96" width="48" height="48" alt="iannini25" title="iannini25"></a>
+<a href="https://github.com/jeffmarket12"><img src="https://github.com/jeffmarket12.png?size=96" width="48" height="48" alt="jeffmarket12" title="jeffmarket12"></a>
+<a href="https://github.com/sapeyasapeya-create"><img src="https://github.com/sapeyasapeya-create.png?size=96" width="48" height="48" alt="sapeyasapeya-create" title="sapeyasapeya-create"></a>
+</p>
+
+Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/search?q=org%3Adeputyos+label%3A%22good+first+issue%22+is%3Aissue+is%3Aopen&type=issues) or say hello in [Discussions](https://github.com/orgs/deputyos/discussions).
+
+<!-- contributors:end -->
